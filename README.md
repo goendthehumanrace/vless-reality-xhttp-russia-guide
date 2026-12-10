@@ -13,6 +13,7 @@
 Подробнее о механизме работы:
 - [Как устроен протокол VLESS Reality](https://drumvpn.online/vless-reality)
 - [Обход белых списков на мобильном интернете (LTE)](https://drumvpn.online/obhod-belyh-spiskov)
+- [Технический разбор на VC.ru: почему классический VPN не работает на LTE и как спасает VLESS Reality + XHTTP через CDN](https://vc.ru/services/3313228-pochemu-klassicheskii-vpn-ne-rabotaet-na-mobilnom-internete-lte-v-2026-godu-i-kak-spasaet-svyazka-vless-reality-xhttp-cherez-cdn)
 
 ---
 
