@@ -1,3 +1,5 @@
+[🇷🇺 Русский](README.md) | [🇬🇧 English](README.en.md)
+
 # Настройка VLESS Reality и XHTTP (LTE / Wi-Fi) в России — 2026
 
 Краткий технический справочник по подключению и стабильной работе клиентов на ядре **Xray-core** (VLESS Reality + XHTTP через CDN) на iOS, Android, Windows и macOS.
@@ -17,6 +19,10 @@
 - [Сравнение VLESS Reality, WireGuard и OpenVPN в РФ](https://drumvpn.online/sravnenie-vless-wireguard-openvpn)
 - [VPN для мобильного интернета (LTE/4G/5G и обход замедлений операторов)](https://drumvpn.online/vpn-dlya-mobilnogo-interneta)
 - [VPN для TikTok и Instagram без падения скорости и проблем с Reels](https://drumvpn.online/vpn-dlya-tiktok-instagram)
+- [Инженерный кейс на Dev.to: исправление XHTTP 405/413/502 и лимита iOS 50 МБ (EN)](https://dev.to/drumvpn/fixing-xray-xhttp-cdn-streaming-errors-405413502-and-ios-50mb-networkextension-oom-521o)
+- [VPN для работы, Figma, Notion и GitHub Copilot](https://drumvpn.online/vpn-dlya-raboty)
+- [VPN для игр с низким пингом (Roblox, Steam, Discord)](https://drumvpn.online/vpn-dlya-igr)
+- [Бесплатный тест VPN на 3 дня без привязки карты](https://drumvpn.online/besplatnyi-vpn-test)
 
 ---
 
