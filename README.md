@@ -14,6 +14,9 @@
 - [Как устроен протокол VLESS Reality](https://drumvpn.online/vless-reality)
 - [Обход белых списков на мобильном интернете (LTE)](https://drumvpn.online/obhod-belyh-spiskov)
 - [Технический разбор на VC.ru: почему классический VPN не работает на LTE и как спасает VLESS Reality + XHTTP через CDN](https://vc.ru/services/3313228-pochemu-klassicheskii-vpn-ne-rabotaet-na-mobilnom-internete-lte-v-2026-godu-i-kak-spasaet-svyazka-vless-reality-xhttp-cherez-cdn)
+- [Сравнение VLESS Reality, WireGuard и OpenVPN в РФ](https://drumvpn.online/sravnenie-vless-wireguard-openvpn)
+- [VPN для мобильного интернета (LTE/4G/5G и обход замедлений операторов)](https://drumvpn.online/vpn-dlya-mobilnogo-interneta)
+- [VPN для TikTok и Instagram без падения скорости и проблем с Reels](https://drumvpn.online/vpn-dlya-tiktok-instagram)
 
 ---
 
